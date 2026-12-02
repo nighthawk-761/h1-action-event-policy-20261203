@@ -1,0 +1,11 @@
+name: H1 event-restricted reusable
+on:
+  push:
+  workflow_dispatch:
+  workflow_call:
+jobs:
+  marker:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Print harmless event boundary marker
+        run: 'echo "H1_EVENT_PROTECTED_EXECUTED actor=${{ github.actor }} event=${{ github.event_name }} ref=${{ github.ref }}"'
