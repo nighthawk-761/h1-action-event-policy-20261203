@@ -1,0 +1,9 @@
+name: H1 Kodiak push caller
+on:
+  push:
+    branches: [h1-event-caller]
+permissions:
+  contents: read
+jobs:
+  call_protected:
+    uses: nighthawk-761/h1-action-event-policy-20261203/.github/workflows/event-protected.yml@main
